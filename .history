@@ -1,0 +1,11 @@
+[
+  {
+    "id": 1,
+    "timestamp": "2025-11-14T23:38:30.235816",
+    "command": "ls",
+    "args": [
+      "C:\\Users\\USER\\PycharmProjects\\PythonProject5\\Console-App-Sample"
+    ],
+    "full_command": "ls C:\\Users\\USER\\PycharmProjects\\PythonProject5\\Console-App-Sample"
+  }
+]

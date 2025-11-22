@@ -1,0 +1,50 @@
+[
+  {
+    "id": 1,
+    "timestamp": "2025-11-15T01:49:21.406264",
+    "command": [
+      "ls"
+    ],
+    "args": [
+      ".\\src\\main",
+      "-l"
+    ],
+    "full_command": "['ls'] .\\src\\main -l"
+  },
+  {
+    "id": 2,
+    "timestamp": "2025-11-15T01:52:51.134489",
+    "command": [
+      "ls"
+    ],
+    "args": [
+      ".\\src\\main",
+      "-l"
+    ],
+    "full_command": "['ls'] .\\src\\main -l"
+  },
+  {
+    "id": 3,
+    "timestamp": "2025-11-15T01:55:55.975181",
+    "command": [
+      "ls"
+    ],
+    "args": [
+      ".\\src\\main",
+      "-l"
+    ],
+    "full_command": "['ls'] .\\src\\main -l"
+  },
+  {
+    "id": 4,
+    "timestamp": "2025-11-15T01:56:36.392168",
+    "command": [
+      "ls"
+    ],
+    "args": [
+      ".\\src\\main",
+      "-l"
+    ],
+    "full_command": "['ls'] .\\src\\main -l"
+  }
+]

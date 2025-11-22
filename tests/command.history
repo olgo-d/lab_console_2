@@ -1,0 +1,26 @@
+[
+  {
+    "id": 1,
+    "command": "['ls'] C:\\Users\\USER\\AppData\\Local\\Temp\\pytest-of-USER\\pytest-5\\test_ls_simple0"
+  },
+  {
+    "id": 2,
+    "command": "['ls'] C:\\Users\\USER\\AppData\\Local\\Temp\\pytest-of-USER\\pytest-5\\test_ls_long_format0 -l"
+  },
+  {
+    "id": 3,
+    "command": "['ls'] C:\\Users\\USER\\AppData\\Local\\Temp\\pytest-of-USER\\pytest-5\\test_ls_no_read_permission0\\secret"
+  },
+  {
+    "id": 4,
+    "command": "['ls'] C:\\Users\\USER\\AppData\\Local\\Temp\\pytest-of-USER\\pytest-10\\test_ls_simple0"
+  },
+  {
+    "id": 5,
+    "command": "['ls'] C:\\Users\\USER\\AppData\\Local\\Temp\\pytest-of-USER\\pytest-10\\test_ls_long_format0 -l"
+  },
+  {
+    "id": 6,
+    "command": "['ls'] C:\\Users\\USER\\AppData\\Local\\Temp\\pytest-of-USER\\pytest-10\\test_ls_raises_oserror0"
+  }
+]
