@@ -7,5 +7,61 @@
       "C:\\Users\\USER\\PycharmProjects\\PythonProject5\\Console-App-Sample"
     ],
     "full_command": "ls C:\\Users\\USER\\PycharmProjects\\PythonProject5\\Console-App-Sample"
+  },
+  {
+    "id": 2,
+    "command": "ls C:\\Users\\USER\\PycharmProjects\\PythonProject5\\Console-App-Sample"
+  },
+  {
+    "id": 3,
+    "command": "ls C:\\Users\\USER\\PycharmProjects\\PythonProject5\\Console-App-Sample"
+  },
+  {
+    "id": 4,
+    "command": "ls C:\\Users\\USER\\PycharmProjects\\PythonProject5\\Console-App-Sample"
+  },
+  {
+    "id": 5,
+    "command": "ls C:\\Users\\USER\\PycharmProjects\\PythonProject5\\Console-App-Sample"
+  },
+  {
+    "id": 6,
+    "command": "ls C:\\Users\\USER\\PycharmProjects\\PythonProject5\\Console-App-Sample"
+  },
+  {
+    "id": 7,
+    "command": "ls C:\\Users\\USER\\PycharmProjects\\PythonProject5\\Console-App-Sample"
+  },
+  {
+    "id": 8,
+    "command": "ls C:\\Users\\USER\\PycharmProjects\\PythonProject5\\Console-App-Sample"
+  },
+  {
+    "id": 9,
+    "command": "ls C:\\Users\\USER\\PycharmProjects\\PythonProject5\\Console-App-Sample"
+  },
+  {
+    "id": 10,
+    "command": "ls C:\\Users\\USER\\PycharmProjects\\PythonProject5\\Console-App-Sample"
+  },
+  {
+    "id": 11,
+    "command": "ls C:\\Users\\USER\\PycharmProjects\\PythonProject5\\Console-App-Sample"
+  },
+  {
+    "id": 12,
+    "command": "ls C:\\Users\\USER\\PycharmProjects\\PythonProject5\\Console-App-Sample"
+  },
+  {
+    "id": 13,
+    "command": "mv C:\\Users\\USER\\PycharmProjects\\PythonProject5\\Console-App-Sample\\tests_old C:\\Users\\USER\\PycharmProjects\\PythonProject5"
+  },
+  {
+    "id": 14,
+    "command": "rm Console-App-Sample\\tests\\.history"
+  },
+  {
+    "id": 15,
+    "command": "rm C:\\Users\\USER\\PycharmProjects\\PythonProject5\\Console-App-Sample\\tests\\.history"
   }
 ]

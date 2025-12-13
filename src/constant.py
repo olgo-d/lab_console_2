@@ -1,1 +1,0 @@
-namber_last = 0
