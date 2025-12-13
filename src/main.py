@@ -8,7 +8,7 @@ from pathlib import Path
 
 import typer
 from typer import Typer, Context
-from typing import Optional
+from typing import Optional, Literal
 from src.dependencies.container import Container
 from src.enums.file_mode import FileReadMode
 from src.services.OSconsole import OSConsoleService
@@ -64,18 +64,20 @@ def cat(
     filename: Path = typer.Argument(
         ..., exists=False, readable=False, help="печатает файл"
     ),
-    mode: bool = typer.Option(False, "--bytes", "-b", help="Чтение в формате bytes"),
+    read_mode: bool = typer.Option(False, "--bytes", "-b", help="Чтение в формате bytes"),
 ):
     """
     Cat a file
     :param ctx: Объект контекста типа для имитации контейнера di
     :param filename: Имя файла для cat
-    :param mode: Режим чтения файла в (bytes/string)
+    :param read_mode: Режим чтения файла в (bytes/string)
     :return: содержимое файла
     """
     try:
         container: Container = get_container(ctx)
-        mode = FileReadMode.bytes if mode else FileReadMode.string
+        mode: Literal[FileReadMode.string, FileReadMode.bytes] = (
+            FileReadMode.bytes if read_mode else FileReadMode.string
+        )
         data = container.console_service.cat(
             filename,
             mode=mode,
@@ -271,7 +273,7 @@ def grep(
     ),
     recursion_flag: bool = typer.Option(False, "-r", help="рекурсивный поиск в подкаталогах."),
     ignore_flag: bool = typer.Option(False, "-r", help="поиск без учёта регистра.")
-    ) -> list[list[str]]:
+    ) -> None:
     """
     поиск строк, соответствующих шаблону pattern в файлах.
     :param ctx: Объект контекста типа для имитации контейнера di

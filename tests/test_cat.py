@@ -1,5 +1,4 @@
 import logging
-from pathlib import Path
 import pytest
 from src.enums.file_mode import FileReadMode
 from src.services.OSconsole import OSConsoleService

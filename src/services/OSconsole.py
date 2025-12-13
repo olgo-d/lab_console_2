@@ -127,7 +127,7 @@ class OSConsoleService(OSConsoleServiceBase):
     ) -> None:
 
         if recursion_flag:
-            history_manager.add_command('cp', [str(copyname), str(dirname), recursion_flag])
+            history_manager.add_command('cp', [str(copyname), str(dirname), '-r'])
         else:
             history_manager.add_command('cp', [str(copyname), str(dirname)])
 
@@ -177,7 +177,7 @@ class OSConsoleService(OSConsoleServiceBase):
     ) -> None:
 
         if recursion_flag:
-            history_manager.add_command('rm', [str(filename), recursion_flag])
+            history_manager.add_command('rm', [str(filename), '-r'])
         else:
             history_manager.add_command('rm', [str(filename)])
 
@@ -360,9 +360,9 @@ class OSConsoleService(OSConsoleServiceBase):
 
         flag = [str(pattern), str(path)]
         if recursion_flag:
-            flag.append(recursion_flag)
+            flag.append("--recursive")
         if ignore_flag:
-            flag.append(ignore_flag)
+            flag.append("--ignore")
         history_manager.add_command('grep', flag)
 
         try:

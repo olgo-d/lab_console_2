@@ -7,3 +7,6 @@ dependencies = [
     "ruff>=0.14.2",
     "typer>=0.20.0",
 ]
+
+[tool.mypy]
+exclude = '(^tests/)'
