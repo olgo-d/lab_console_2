@@ -3,6 +3,7 @@ import os
 from src.common.config import LOGGING_CONFIG
 
 import logging
+import logging.config
 import sys
 from pathlib import Path
 
